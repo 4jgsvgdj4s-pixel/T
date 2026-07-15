@@ -1,0 +1,14 @@
+-- Dans la fonction FireRemote
+local remotesFolder = ReplicatedStorage:FindFirstChild("Remotes") -- <- Ici
+if not remotesFolder then return false end
+local r = remotesFolder:FindFirstChild(name)
+-- ...
+
+-- Dans la fonction StartRecord
+local remotesFolder = ReplicatedStorage:FindFirstChild("Remotes") -- <- Ici aussi
+if not remotesFolder then
+    Notify("Remotes folder not found!") -- <- Tu devrais voir ce message !
+    Fares.Recording = false
+    return
+end
+-- ...
